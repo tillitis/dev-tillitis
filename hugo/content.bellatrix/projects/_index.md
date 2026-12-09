@@ -51,3 +51,4 @@ application for TKey.
 - [Test apps](https://github.com/tillitis/tkey-testapps): Test apps
   for LED, execution monitor, TRNG, timer, and touch
 - [rusTkey ("rusty key") a library for developing TKey applications in rust](https://codeberg.org/rustkey/rustkey)
+- [TKey Falcon Signer](https://github.com/secworks/tkey-falcon-signer)
