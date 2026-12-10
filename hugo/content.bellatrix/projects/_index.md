@@ -41,6 +41,7 @@ Disk Encryption and measured boot solution for Linux and Qubes
 - [Keylet](https://github.com/jku/keylet): Python client library and
 CLI tool, that implements a Post-Quantum Crypto (ML-DSA) signer
 application for TKey.
+- [TKey Ed448 Signer](https://github.com/secworks/tkey-ed448-signer)
 
 ## Device applications
 
